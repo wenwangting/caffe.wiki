@@ -29,8 +29,8 @@ message AddressBook {
 }
 ```
 Generated this message with command:  
->protoc -I=$SRC_DIR --cpp_out=$DST_DIR $SRC_DIR/addressbook.proto  
-Using c++ code to access address book using api provided by generated file.
+     protoc -I=$SRC_DIR --cpp_out=$DST_DIR $SRC_DIR/addressbook.proto  
+Using c++ code to access address book using api provided by generated file.  
 ~~~~c++
 	//
 	// Created by carl on 11/30/16.
